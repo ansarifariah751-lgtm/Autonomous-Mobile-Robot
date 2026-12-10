@@ -7,7 +7,7 @@ navigates to a target location without human control.
 ## Progress
 
 - [x] Stage 1: Robot kinematics, animated motion, obstacle environment, collision detection
-- [ ] Stage 2: Simulated LiDAR sensor
+- [x] Stage 2: Simulated LiDAR sensor
 - [ ] Stage 3: Obstacle avoidance
 - [ ] Stage 4: Goal-based navigation and path planning
 - [ ] Stage 5: Evaluation (success rate, collisions, path length, time)
